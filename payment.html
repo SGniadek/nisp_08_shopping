@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Płatność - Bezpieczna Transakcja</title>
+    <link rel="stylesheet" href="payment.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-circles">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <main class="container">
+        <section class="glass-card payment-box">
+            <header class="payment-header">
+                <a href="purchase.html" class="back-btn">← Powrót</a>
+                <h1>Finalizacja płatności</h1>
+            </header>
+
+            <div class="order-total-display">
+                <p>Do zapłaty:</p>
+                <h2 id="final-amount">0,00 zł</h2>
+            </div>
+
+            <form id="payment-form">
+                <div class="input-group">
+                    <label>Imię i nazwisko na karcie</label>
+                    <input type="text" id="cardholder" placeholder="Jan Kowalski" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Numer karty</label>
+                    <input type="text" id="cardnumber" placeholder="0000 0000 0000 0000" maxlength="19" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Data ważności</label>
+                        <input type="text" id="expiry" placeholder="MM/YY" maxlength="5" required>
+                    </div>
+                    <div class="input-group">
+                        <label>CVV</label>
+                        <input type="password" id="cvv" placeholder="***" maxlength="3" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="pay-btn" id="submit-btn">
+                    Zapłać teraz
+                </button>
+            </form>
+
+            <div id="success-message" class="hidden">
+                <div class="success-icon">✓</div>
+                <h2>Płatność udana!</h2>
+                <p>Twoje zamówienie jest już w drodze.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="payment.js"></script>
+</body>
+</html>
