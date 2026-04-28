@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twój Koszyk - Glassmorphism Style</title>
+    <link rel="stylesheet" href="purchase.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-circles">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <main class="container">
+        <section class="glass-card">
+            <header class="cart-header">
+                <h1>Twój Koszyk</h1>
+                <span class="items-count">3 przedmioty</span>
+            </header>
+
+            <div class="cart-content">
+                <div class="cart-items">
+                    <div class="product-card">
+                        <div class="product-img"></div>
+                        <div class="product-info">
+                            <h3>Słuchawki Wireless Pro</h3>
+                            <p>Elektronika / Audio</p>
+                        </div>
+                        <div class="quantity-control">
+                            <button>-</button>
+                            <span>1</span>
+                            <button>+</button>
+                        </div>
+                        <div class="price">599,00 zł</div>
+                        <button class="remove-btn">&times;</button>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-img alt-img"></div>
+                        <div class="product-info">
+                            <h3>Smartwatch Series X</h3>
+                            <p>Wearables</p>
+                        </div>
+                        <div class="quantity-control">
+                            <button>-</button>
+                            <span>2</span>
+                            <button>+</button>
+                        </div>
+                        <div class="price">1 249,00 zł</div>
+                        <button class="remove-btn">&times;</button>
+                    </div>
+                </div>
+
+                <aside class="summary-card">
+                    <h2>Podsumowanie</h2>
+                    <div class="summary-row">
+                        <span>Wartość koszyka</span>
+                        <span>1 848,00 zł</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Dostawa</span>
+                        <span>0,00 zł</span>
+                    </div>
+                    <hr>
+                    <div class="summary-row total">
+                        <span>Razem</span>
+                        <span>1 848,00 zł</span>
+                    </div>
+                    <button class="checkout-btn">Przejdź do płatności</button>
+                    <a href="#" class="back-link">Kontynuuj zakupy</a>
+                </aside>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
