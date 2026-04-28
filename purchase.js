@@ -100,8 +100,7 @@ const updateSummary = (total) => {
 window.checkout = () => {
     const cart = getCart();
     if (cart.length > 0) {
-        alert('Dziękujemy za zakupy! Przekierowanie do bramki płatności...');
-        // Tutaj logika przekierowania
+        window.location.href = 'payment.html'; // Przekierowanie
     } else {
         alert('Koszyk jest pusty!');
     }
