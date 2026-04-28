@@ -1,11 +1,101 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shopping</title>
+  <meta charset="UTF-8" />
+  <title>Glassmorphism Shop</title>
+  <link rel="stylesheet" href="shopping-list.css">
+  <meta name="author" content="Szymon Gniadek, Rafał Kwiek">
 </head>
 <body>
+  <div class="scene">
+    <div class="shell">
+      <div class="header">
+        <div class="title-block">
+          <div class="title-pill">
+            <span class="title-pill-dot"></span>
+            LIVE COLLECTION
+          </div>
+          <div class="title-row">
+            <div class="title">
+              Hyperglass <span class="accent">Product Deck</span>
+            </div>
+          </div>
+          <div class="subtitle">
+            Przeglądaj kolekcję i dodawaj produkty do koszyka z pełnym, dopaminowym doświadczeniem glassmorphism.
+          </div>
+        </div>
+
+        <button class="cart-summary" type="button">
+          <div class="cart-icon-wrap">
+            <div class="cart-icon"></div>
+            <div class="cart-glow"></div>
+          </div>
+          <div class="cart-text">
+            <div class="cart-label">Koszyk</div>
+            <div class="cart-value-row">
+              <div class="cart-total"><span id="cart-total">0,00</span> zł</div>
+              <div class="cart-count-pill empty">
+                <span id="cart-count">0</span> szt.
+              </div>
+            </div>
+          </div>
+        </button>
+      </div>
+
+      <div class="content">
+        <div class="product-grid" id="product-grid">
+          <!-- Karty produktów generowane w JS -->
+        </div>
+
+        <aside class="sidebar">
+          <div class="sidebar-inner">
+            <div class="sidebar-header">
+              <div class="sidebar-title">Podsumowanie</div>
+              <div class="sidebar-chip" id="sidebar-chip">0 pozycji</div>
+            </div>
+
+            <div class="sidebar-body">
+              <div class="sidebar-row">
+                <span>Produkty</span>
+                <strong id="summary-items">0,00 zł</strong>
+              </div>
+              <div class="sidebar-row">
+                <span>Rabat dopaminowy</span>
+                <span>- <strong id="summary-discount">0,00 zł</strong></span>
+              </div>
+              <div class="sidebar-row">
+                <span>Szklany boost</span>
+                <span>+ <strong id="summary-fee">0,00 zł</strong></span>
+              </div>
+              <div class="sidebar-divider"></div>
+              <div class="sidebar-total">
+                <span>Do zapłaty</span>
+                <div>
+                  <strong id="summary-total">0,00 zł</strong>
+                  <span>z VAT</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sidebar-footer">
+              <button class="checkout-btn disabled" id="checkout-btn" type="button">
+                Finalizuj hiper zakup
+              </button>
+              <div class="sidebar-note">
+                <span class="sidebar-note-dot"></span>
+                Twoje kliknięcia generują konfetti, błyski i lekką euforię wizualną.
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <div class="confetti-layer" id="confetti-layer"></div>
+  <div class="spark-layer" id="spark-layer"></div>
+
+  <script src="shopping-list.js"></script>
     
 </body>
 </html>
