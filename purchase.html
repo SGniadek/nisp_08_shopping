@@ -17,47 +17,18 @@
         <section class="glass-card">
             <header class="cart-header">
                 <h1>Twój Koszyk</h1>
-                <span class="items-count">3 przedmioty</span>
+                <span id="items-count-text" class="items-count">0 przedmiotów</span>
             </header>
 
             <div class="cart-content">
-                <div class="cart-items">
-                    <div class="product-card">
-                        <div class="product-img"></div>
-                        <div class="product-info">
-                            <h3>Słuchawki Wireless Pro</h3>
-                            <p>Elektronika / Audio</p>
-                        </div>
-                        <div class="quantity-control">
-                            <button>-</button>
-                            <span>1</span>
-                            <button>+</button>
-                        </div>
-                        <div class="price">599,00 zł</div>
-                        <button class="remove-btn">&times;</button>
+                <div id="cart-items-container" class="cart-items">
                     </div>
-
-                    <div class="product-card">
-                        <div class="product-img alt-img"></div>
-                        <div class="product-info">
-                            <h3>Smartwatch Series X</h3>
-                            <p>Wearables</p>
-                        </div>
-                        <div class="quantity-control">
-                            <button>-</button>
-                            <span>2</span>
-                            <button>+</button>
-                        </div>
-                        <div class="price">1 249,00 zł</div>
-                        <button class="remove-btn">&times;</button>
-                    </div>
-                </div>
 
                 <aside class="summary-card">
                     <h2>Podsumowanie</h2>
                     <div class="summary-row">
                         <span>Wartość koszyka</span>
-                        <span>1 848,00 zł</span>
+                        <span id="subtotal-price">0,00 zł</span>
                     </div>
                     <div class="summary-row">
                         <span>Dostawa</span>
@@ -66,13 +37,15 @@
                     <hr>
                     <div class="summary-row total">
                         <span>Razem</span>
-                        <span>1 848,00 zł</span>
+                        <span id="total-price">0,00 zł</span>
                     </div>
-                    <button class="checkout-btn">Przejdź do płatności</button>
+                    <button class="checkout-btn" onclick="checkout()">Przejdź do płatności</button>
                     <a href="#" class="back-link">Kontynuuj zakupy</a>
                 </aside>
             </div>
         </section>
     </main>
+
+    <script src="purchase.js"></script>
 </body>
 </html>
